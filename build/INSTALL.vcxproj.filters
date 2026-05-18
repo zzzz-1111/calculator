@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\CMakeFiles\eec7e7c5eb4f17601e88f0ca1092d1cc\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{30511CAE-1615-32CA-AC65-B90608E79B5E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,28 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.3/Modules/BasicConfigVersion-SameMajorVersion.cmake.in
+C:/Program Files/CMake/share/cmake-4.3/Modules/CMakePackageConfigHelpers.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/CPack.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/CPackComponent.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/CheckCXXSourceCompiles.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/CheckIncludeFileCXX.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/CheckLibraryExists.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/FindPackageMessage.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/FindThreads.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/GNUInstallDirs.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/Internal/CheckSourceCompiles.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/WriteBasicConfigVersionFile.cmake
+C:/Program Files/CMake/share/cmake-4.3/Templates/CPackConfig.cmake.in
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/CMakeLists.txt
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/cmake/ftxui-config.cmake.in
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/cmake/ftxui_benchmark.cmake
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/cmake/ftxui_coverage.cmake
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/cmake/ftxui_export.cmake
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/cmake/ftxui_fuzzer.cmake
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/cmake/ftxui_install.cmake
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/cmake/ftxui_message.cmake
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/cmake/ftxui_package.cmake
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/cmake/ftxui_set_options.cmake
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/cmake/ftxui_test.cmake
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/cmake/iwyu.cmake
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/ftxui.pc.in

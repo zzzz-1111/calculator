@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\box.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\color.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\color_info.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\image.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\screen.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\string.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\terminal.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\box.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\color.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\color_info.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\image.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\pixel.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\screen.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\string.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\util.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{CD9D7594-F901-3D1B-B525-1F95CFABDC2B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{07B07B91-444D-3FF5-AD3A-82EB0695DD63}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

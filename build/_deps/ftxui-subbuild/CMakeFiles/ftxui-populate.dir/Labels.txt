@@ -1,0 +1,14 @@
+# Target labels
+ ftxui-populate
+# Source files and their labels
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/bb54e473587c493fdf75497bc2aa1c1b/ftxui-populate.rule
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/2a00417232ebd8acc6cfcaa8ca1df17f/ftxui-populate-complete.rule
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/7b326acd8bcd507b5f905f1c75311df6/ftxui-populate-build.rule
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/7b326acd8bcd507b5f905f1c75311df6/ftxui-populate-configure.rule
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/7b326acd8bcd507b5f905f1c75311df6/ftxui-populate-download.rule
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/7b326acd8bcd507b5f905f1c75311df6/ftxui-populate-install.rule
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/7b326acd8bcd507b5f905f1c75311df6/ftxui-populate-mkdir.rule
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/7b326acd8bcd507b5f905f1c75311df6/ftxui-populate-patch.rule
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/7b326acd8bcd507b5f905f1c75311df6/ftxui-populate-test.rule
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/7b326acd8bcd507b5f905f1c75311df6/ftxui-populate-update.rule

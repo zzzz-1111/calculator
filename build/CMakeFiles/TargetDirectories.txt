@@ -1,0 +1,15 @@
+D:/code/cpp/assignment_cpp/calculator/build/CMakeFiles/calculator.dir
+D:/code/cpp/assignment_cpp/calculator/build/CMakeFiles/PACKAGE.dir
+D:/code/cpp/assignment_cpp/calculator/build/CMakeFiles/INSTALL.dir
+D:/code/cpp/assignment_cpp/calculator/build/CMakeFiles/ALL_BUILD.dir
+D:/code/cpp/assignment_cpp/calculator/build/CMakeFiles/ZERO_CHECK.dir
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/CMakeFiles/screen.dir
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/CMakeFiles/dom.dir
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/CMakeFiles/component.dir
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/CMakeFiles/PACKAGE.dir
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/CMakeFiles/INSTALL.dir
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/CMakeFiles/ALL_BUILD.dir
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/examples/CMakeFiles/PACKAGE.dir
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/examples/CMakeFiles/INSTALL.dir
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/doc/CMakeFiles/PACKAGE.dir
+D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/doc/CMakeFiles/INSTALL.dir

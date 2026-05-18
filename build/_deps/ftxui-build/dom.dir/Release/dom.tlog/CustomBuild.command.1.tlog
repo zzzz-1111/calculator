@@ -1,0 +1,10 @@
+^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SRC\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/assignment_cpp/calculator -BD:/code/cpp/assignment_cpp/calculator/build --check-stamp-file D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
