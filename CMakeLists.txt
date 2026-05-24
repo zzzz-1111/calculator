@@ -4,6 +4,13 @@ project(calculator LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
+# Keep executable location predictable across generators/configs.
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
+foreach(OUTPUT_CONFIG IN ITEMS DEBUG RELEASE RELWITHDEBINFO MINSIZEREL)
+  set(CMAKE_RUNTIME_OUTPUT_DIRECTORY_${OUTPUT_CONFIG}
+      ${CMAKE_BINARY_DIR}/bin/${OUTPUT_CONFIG})
+endforeach()
+
 include(FetchContent)
 FetchContent_Declare(
   ftxui

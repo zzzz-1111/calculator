@@ -80,8 +80,41 @@ void Calculator::backspace() {
     }
 }
 
+void Calculator::toggleSign() {
+    if (error_) return;
+
+    if (current_num_.empty() || new_calculation_) {
+        if (display_ == "0") return;
+        current_num_ = display_;
+        new_calculation_ = false;
+    }
+
+    if (current_num_ == "0" || current_num_ == "0.") return;
+
+    if (!current_num_.empty() && current_num_.front() == '-') {
+        current_num_.erase(0, 1);
+    } else {
+        current_num_.insert(0, 1, '-');
+    }
+
+    display_ = current_num_.empty() ? "0" : current_num_;
+}
+
+void Calculator::percent() {
+    if (error_) return;
+
+    if (current_num_.empty() || current_num_ == "-") {
+        return;
+    }
+
+    double value = stringToDouble(current_num_) / 100.0;
+    current_num_ = doubleToString(value);
+    display_ = current_num_;
+    new_calculation_ = false;
+}
+
 void Calculator::calculate() {
-    if (operation_ == 0 || current_num_.empty()) {
+    if (operation_ == 0 || current_num_.empty() || current_num_ == "-") {
         return;
     }
     

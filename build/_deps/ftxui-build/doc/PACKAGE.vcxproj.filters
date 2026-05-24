@@ -1,13 +1,13 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\CMakeFiles\77aaaa37cecb7b1694a06a71cd793dc0\PACKAGE_force.rule">
+    <CustomBuild Include="D:\code\cpp\calculator\build\CMakeFiles\9c27c56049fd06b84d0e7c4d003ffb39\PACKAGE_force.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
     <Filter Include="CMake Rules">
-      <UniqueIdentifier>{30511CAE-1615-32CA-AC65-B90608E79B5E}</UniqueIdentifier>
+      <UniqueIdentifier>{8C4DB7E8-9270-3F1E-B333-6815645C1C81}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

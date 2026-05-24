@@ -22,7 +22,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <PropertyGroup Label="Globals">
-    <ProjectGuid>{172424BF-B1DB-3E32-8379-57877C5F4CBC}</ProjectGuid>
+    <ProjectGuid>{298ECE90-BF2D-35C3-BF11-2971FDF76E7B}</ProjectGuid>
     <Keyword>Win32Proj</Keyword>
     <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
     <Platform>x64</Platform>
@@ -59,26 +59,26 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup>
     <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-build\Debug\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\code\cpp\calculator\build\_deps\ftxui-build\Debug\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">screen.dir\Debug\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">ftxui-screen</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-build\Release\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\code\cpp\calculator\build\_deps\ftxui-build\Release\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">screen.dir\Release\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">ftxui-screen</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-build\MinSizeRel\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\code\cpp\calculator\build\_deps\ftxui-build\MinSizeRel\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">screen.dir\MinSizeRel\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">ftxui-screen</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-build\RelWithDebInfo\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\code\cpp\calculator\build\_deps\ftxui-build\RelWithDebInfo\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">screen.dir\RelWithDebInfo\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">ftxui-screen</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\code\cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
@@ -105,10 +105,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;UNICODE;_UNICODE;FTXUI_MICROSOFT_TERMINAL_FALLBACK;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\code\cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\code\cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -121,7 +121,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\code\cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
@@ -149,10 +149,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;UNICODE;_UNICODE;FTXUI_MICROSOFT_TERMINAL_FALLBACK;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\code\cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\code\cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -165,7 +165,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\code\cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
@@ -193,10 +193,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;UNICODE;_UNICODE;FTXUI_MICROSOFT_TERMINAL_FALLBACK;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\code\cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\code\cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -209,7 +209,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\code\cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
@@ -236,10 +236,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;UNICODE;_UNICODE;FTXUI_MICROSOFT_TERMINAL_FALLBACK;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\code\cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\code\cpp\calculator\build\_deps\ftxui-src\src;D:\code\cpp\calculator\build\_deps\ftxui-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -251,11 +251,11 @@
     </Lib>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\CMakeLists.txt">
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-src\CMakeLists.txt">
       <UseUtf8Encoding>Always</UseUtf8Encoding>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/code/cpp/calculator/build/_deps/ftxui-src/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/assignment_cpp/calculator -BD:/code/cpp/assignment_cpp/calculator/build --check-stamp-file D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/calculator -BD:/code/cpp/calculator/build --check-stamp-file D:/code/cpp/calculator/build/_deps/ftxui-build/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -263,12 +263,12 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPack.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPackComponent.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Templates\CPackConfig.cmake.in;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui-config.cmake.in;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_benchmark.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_coverage.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_export.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_fuzzer.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_install.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_message.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_package.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_set_options.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_test.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\iwyu.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\ftxui.pc.in;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-build\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPack.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPackComponent.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Templates\CPackConfig.cmake.in;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui-config.cmake.in;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_benchmark.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_coverage.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_export.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_fuzzer.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_install.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_message.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_package.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_set_options.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_test.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\iwyu.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\ftxui.pc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\code\cpp\calculator\build\_deps\ftxui-build\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/code/cpp/calculator/build/_deps/ftxui-src/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/assignment_cpp/calculator -BD:/code/cpp/assignment_cpp/calculator/build --check-stamp-file D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/calculator -BD:/code/cpp/calculator/build --check-stamp-file D:/code/cpp/calculator/build/_deps/ftxui-build/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -276,12 +276,12 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPack.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPackComponent.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Templates\CPackConfig.cmake.in;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui-config.cmake.in;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_benchmark.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_coverage.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_export.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_fuzzer.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_install.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_message.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_package.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_set_options.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_test.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\iwyu.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\ftxui.pc.in;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-build\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPack.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPackComponent.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Templates\CPackConfig.cmake.in;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui-config.cmake.in;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_benchmark.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_coverage.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_export.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_fuzzer.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_install.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_message.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_package.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_set_options.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_test.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\iwyu.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\ftxui.pc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\code\cpp\calculator\build\_deps\ftxui-build\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/code/cpp/calculator/build/_deps/ftxui-src/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/assignment_cpp/calculator -BD:/code/cpp/assignment_cpp/calculator/build --check-stamp-file D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/calculator -BD:/code/cpp/calculator/build --check-stamp-file D:/code/cpp/calculator/build/_deps/ftxui-build/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -289,12 +289,12 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPack.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPackComponent.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Templates\CPackConfig.cmake.in;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui-config.cmake.in;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_benchmark.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_coverage.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_export.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_fuzzer.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_install.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_message.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_package.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_set_options.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_test.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\iwyu.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\ftxui.pc.in;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-build\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPack.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPackComponent.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Templates\CPackConfig.cmake.in;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui-config.cmake.in;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_benchmark.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_coverage.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_export.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_fuzzer.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_install.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_message.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_package.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_set_options.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_test.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\iwyu.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\ftxui.pc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\code\cpp\calculator\build\_deps\ftxui-build\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-src/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/code/cpp/calculator/build/_deps/ftxui-src/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/assignment_cpp/calculator -BD:/code/cpp/assignment_cpp/calculator/build --check-stamp-file D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-build/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/calculator -BD:/code/cpp/calculator/build --check-stamp-file D:/code/cpp/calculator/build/_deps/ftxui-build/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -302,32 +302,32 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPack.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPackComponent.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Templates\CPackConfig.cmake.in;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui-config.cmake.in;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_benchmark.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_coverage.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_export.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_fuzzer.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_install.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_message.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_package.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_set_options.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_test.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\cmake\iwyu.cmake;D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\ftxui.pc.in;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-build\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPack.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPackComponent.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Templates\CPackConfig.cmake.in;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui-config.cmake.in;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_benchmark.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_coverage.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_export.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_fuzzer.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_install.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_message.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_package.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_set_options.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\ftxui_test.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\cmake\iwyu.cmake;D:\code\cpp\calculator\build\_deps\ftxui-src\ftxui.pc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\code\cpp\calculator\build\_deps\ftxui-build\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\box.hpp" />
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\color.hpp" />
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\color_info.hpp" />
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\image.hpp" />
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\pixel.hpp" />
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\screen.hpp" />
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\string.hpp" />
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\box.cpp" />
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\color.cpp" />
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\color_info.cpp" />
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\image.cpp" />
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\screen.cpp" />
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\string.cpp" />
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\terminal.cpp" />
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\util.hpp" />
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\box.hpp" />
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\color.hpp" />
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\color_info.hpp" />
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\image.hpp" />
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\pixel.hpp" />
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\screen.hpp" />
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\screen\string.hpp" />
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\box.cpp" />
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\color.cpp" />
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\color_info.cpp" />
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\image.cpp" />
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\screen.cpp" />
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\string.cpp" />
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\terminal.cpp" />
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\screen\util.hpp" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
-    <ProjectReference Include="D:\code\cpp\assignment_cpp\calculator\build\ZERO_CHECK.vcxproj">
-      <Project>{7D7E06CF-F756-30AB-8D69-F9D6F2D4C87E}</Project>
+    <ProjectReference Include="D:\code\cpp\calculator\build\ZERO_CHECK.vcxproj">
+      <Project>{D95AD694-BCCC-3D09-8C7A-F82BF66FE26D}</Project>
       <Name>ZERO_CHECK</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>

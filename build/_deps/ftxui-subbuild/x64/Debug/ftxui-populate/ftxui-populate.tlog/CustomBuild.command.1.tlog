@@ -1,8 +1,8 @@
-^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\7B326ACD8BCD507B5F905F1C75311DF6\FTXUI-POPULATE-MKDIR.RULE
+^D:\CODE\CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\EBB8D8CCE59BB115C7B37A9215C8F254\FTXUI-POPULATE-MKDIR.RULE
 setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/tmp/ftxui-populate-mkdirs.cmake
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P D:/code/cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/tmp/ftxui-populate-mkdirs.cmake
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-mkdir
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-mkdir
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
@@ -10,15 +10,15 @@ endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd
-^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\7B326ACD8BCD507B5F905F1C75311DF6\FTXUI-POPULATE-DOWNLOAD.RULE
+^D:\CODE\CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\EBB8D8CCE59BB115C7B37A9215C8F254\FTXUI-POPULATE-DOWNLOAD.RULE
 setlocal
-cd D:\code\cpp\assignment_cpp\calculator\build\_deps
+cd D:\code\cpp\calculator\build\_deps
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/tmp/ftxui-populate-gitclone.cmake
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/code/cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/tmp/ftxui-populate-gitclone.cmake
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-download
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-download
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
@@ -26,13 +26,13 @@ endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd
-^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\7B326ACD8BCD507B5F905F1C75311DF6\FTXUI-POPULATE-UPDATE.RULE
+^D:\CODE\CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\EBB8D8CCE59BB115C7B37A9215C8F254\FTXUI-POPULATE-UPDATE.RULE
 setlocal
-cd D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src
+cd D:\code\cpp\calculator\build\_deps\ftxui-src
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/tmp/ftxui-populate-gitupdate.cmake
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/code/cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/tmp/ftxui-populate-gitupdate.cmake
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
@@ -40,11 +40,11 @@ endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd
-^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\7B326ACD8BCD507B5F905F1C75311DF6\FTXUI-POPULATE-PATCH.RULE
+^D:\CODE\CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\EBB8D8CCE59BB115C7B37A9215C8F254\FTXUI-POPULATE-PATCH.RULE
 setlocal
 "C:\Program Files\CMake\bin\cmake.exe" -E echo_append
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-patch
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-patch
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
@@ -52,31 +52,15 @@ endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd
-^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\7B326ACD8BCD507B5F905F1C75311DF6\FTXUI-POPULATE-CONFIGURE.RULE
+^D:\CODE\CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\EBB8D8CCE59BB115C7B37A9215C8F254\FTXUI-POPULATE-CONFIGURE.RULE
 setlocal
-cd D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-build
-if %errorlevel% neq 0 goto :cmEnd
-D:
-if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
-if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-configure
-if %errorlevel% neq 0 goto :cmEnd
-:cmEnd
-endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
-:cmErrorLevel
-exit /b %1
-:cmDone
-if %errorlevel% neq 0 goto :VCEnd
-^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\7B326ACD8BCD507B5F905F1C75311DF6\FTXUI-POPULATE-BUILD.RULE
-setlocal
-cd D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-build
+cd D:\code\cpp\calculator\build\_deps\ftxui-build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
 "C:\Program Files\CMake\bin\cmake.exe" -E echo_append
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-build
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-configure
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
@@ -84,15 +68,15 @@ endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd
-^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\7B326ACD8BCD507B5F905F1C75311DF6\FTXUI-POPULATE-INSTALL.RULE
+^D:\CODE\CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\EBB8D8CCE59BB115C7B37A9215C8F254\FTXUI-POPULATE-BUILD.RULE
 setlocal
-cd D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-build
+cd D:\code\cpp\calculator\build\_deps\ftxui-build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
 "C:\Program Files\CMake\bin\cmake.exe" -E echo_append
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-install
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-build
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
@@ -100,15 +84,15 @@ endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd
-^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\7B326ACD8BCD507B5F905F1C75311DF6\FTXUI-POPULATE-TEST.RULE
+^D:\CODE\CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\EBB8D8CCE59BB115C7B37A9215C8F254\FTXUI-POPULATE-INSTALL.RULE
 setlocal
-cd D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-build
+cd D:\code\cpp\calculator\build\_deps\ftxui-build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
 "C:\Program Files\CMake\bin\cmake.exe" -E echo_append
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-test
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-install
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
@@ -116,13 +100,15 @@ endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd
-^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\2A00417232EBD8ACC6CFCAA8CA1DF17F\FTXUI-POPULATE-COMPLETE.RULE
+^D:\CODE\CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\EBB8D8CCE59BB115C7B37A9215C8F254\FTXUI-POPULATE-TEST.RULE
 setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -E make_directory D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/Debug
+cd D:\code\cpp\calculator\build\_deps\ftxui-build
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/Debug/ftxui-populate-complete
+D:
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-done
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-test
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
@@ -130,7 +116,21 @@ endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd
-^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\BB54E473587C493FDF75497BC2AA1C1B\FTXUI-POPULATE.RULE
+^D:\CODE\CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\941B216B25F3A8BD8B48E568441D1B90\FTXUI-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory D:/code/cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/Debug/ftxui-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/code/cpp/calculator/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/Debug/ftxui-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\CODE\CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\7A3FC1D2836914B0E7B0147D56C83CDB\FTXUI-POPULATE.RULE
 setlocal
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
@@ -138,9 +138,9 @@ endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd
-^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKELISTS.TXT
+^D:\CODE\CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKELISTS.TXT
 setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild -BD:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild --check-stamp-file D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/calculator/build/_deps/ftxui-subbuild -BD:/code/cpp/calculator/build/_deps/ftxui-subbuild --check-stamp-file D:/code/cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone

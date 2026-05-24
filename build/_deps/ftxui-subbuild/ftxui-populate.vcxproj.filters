@@ -1,44 +1,44 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\7b326acd8bcd507b5f905f1c75311df6\ftxui-populate-mkdir.rule">
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\ebb8d8cce59bb115c7b37a9215c8f254\ftxui-populate-mkdir.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\7b326acd8bcd507b5f905f1c75311df6\ftxui-populate-download.rule">
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\ebb8d8cce59bb115c7b37a9215c8f254\ftxui-populate-download.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\7b326acd8bcd507b5f905f1c75311df6\ftxui-populate-update.rule">
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\ebb8d8cce59bb115c7b37a9215c8f254\ftxui-populate-update.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\7b326acd8bcd507b5f905f1c75311df6\ftxui-populate-patch.rule">
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\ebb8d8cce59bb115c7b37a9215c8f254\ftxui-populate-patch.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\7b326acd8bcd507b5f905f1c75311df6\ftxui-populate-configure.rule">
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\ebb8d8cce59bb115c7b37a9215c8f254\ftxui-populate-configure.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\7b326acd8bcd507b5f905f1c75311df6\ftxui-populate-build.rule">
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\ebb8d8cce59bb115c7b37a9215c8f254\ftxui-populate-build.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\7b326acd8bcd507b5f905f1c75311df6\ftxui-populate-install.rule">
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\ebb8d8cce59bb115c7b37a9215c8f254\ftxui-populate-install.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\7b326acd8bcd507b5f905f1c75311df6\ftxui-populate-test.rule">
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\ebb8d8cce59bb115c7b37a9215c8f254\ftxui-populate-test.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\2a00417232ebd8acc6cfcaa8ca1df17f\ftxui-populate-complete.rule">
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\941b216b25f3a8bd8b48e568441d1b90\ftxui-populate-complete.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\bb54e473587c493fdf75497bc2aa1c1b\ftxui-populate.rule">
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\7a3fc1d2836914b0e7b0147d56c83cdb\ftxui-populate.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-subbuild\CMakeLists.txt" />
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-subbuild\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\ftxui-populate" />
+    <None Include="D:\code\cpp\calculator\build\_deps\ftxui-subbuild\CMakeFiles\ftxui-populate" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="CMake Rules">
-      <UniqueIdentifier>{55694F1E-1B98-3B59-AF8D-1864C1F2178D}</UniqueIdentifier>
+      <UniqueIdentifier>{88ADE718-E2D5-3639-9D57-464A1519306B}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

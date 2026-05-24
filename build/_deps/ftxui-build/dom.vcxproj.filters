@@ -1,174 +1,174 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\automerge.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\automerge.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\selection_style.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\selection_style.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\blink.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\blink.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\bold.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\bold.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\border.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\border.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\box_helper.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\box_helper.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\canvas.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\canvas.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\clear_under.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\clear_under.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\color.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\color.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\composite_decorator.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\composite_decorator.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\dbox.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\dbox.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\dim.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\dim.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\flex.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\flex.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\flexbox.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\flexbox.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\flexbox_config.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\flexbox_config.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\flexbox_helper.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\flexbox_helper.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\focus.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\focus.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\frame.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\frame.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\gauge.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\gauge.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\graph.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\graph.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\gridbox.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\gridbox.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\hbox.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\hbox.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\hyperlink.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\hyperlink.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\inverted.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\inverted.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\italic.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\italic.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\linear_gradient.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\linear_gradient.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\node.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\node.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\node_decorator.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\node_decorator.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\paragraph.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\paragraph.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\reflect.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\reflect.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\scroll_indicator.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\scroll_indicator.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\selection.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\selection.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\separator.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\separator.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\size.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\size.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\spinner.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\spinner.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\strikethrough.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\strikethrough.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\table.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\table.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\text.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\text.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\underlined.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\underlined.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\underlined_double.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\underlined_double.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\util.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\util.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\vbox.cpp">
+    <ClCompile Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\vbox.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\canvas.hpp">
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\canvas.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\direction.hpp">
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\direction.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\elements.hpp">
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\elements.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\flexbox_config.hpp">
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\flexbox_config.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\node.hpp">
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\node.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\requirement.hpp">
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\requirement.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\selection.hpp">
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\selection.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\take_any_args.hpp">
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\include\ftxui\dom\take_any_args.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\box_helper.hpp">
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\box_helper.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\flexbox_helper.hpp">
+    <ClInclude Include="D:\code\cpp\calculator\build\_deps\ftxui-src\src\ftxui\dom\flexbox_helper.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="D:\code\cpp\assignment_cpp\calculator\build\_deps\ftxui-src\CMakeLists.txt" />
+    <CustomBuild Include="D:\code\cpp\calculator\build\_deps\ftxui-src\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Header Files">
-      <UniqueIdentifier>{CD9D7594-F901-3D1B-B525-1F95CFABDC2B}</UniqueIdentifier>
+      <UniqueIdentifier>{EB686E1B-B9B2-3BAE-84C7-AC55BFD7BB0A}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files">
-      <UniqueIdentifier>{07B07B91-444D-3FF5-AD3A-82EB0695DD63}</UniqueIdentifier>
+      <UniqueIdentifier>{830E415C-2599-3485-90F9-AEB5FB3BD1BB}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

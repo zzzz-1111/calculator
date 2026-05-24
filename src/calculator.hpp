@@ -10,6 +10,8 @@ public:
     void clear();
     void backspace();
     void calculate();
+    void toggleSign();
+    void percent();
     
     std::string getDisplay() const;
     std::string getResult() const;

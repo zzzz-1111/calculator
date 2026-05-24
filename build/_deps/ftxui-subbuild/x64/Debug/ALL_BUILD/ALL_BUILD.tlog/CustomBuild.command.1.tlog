@@ -1,6 +1,6 @@
-^D:\CODE\CPP\ASSIGNMENT_CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKELISTS.TXT
+^D:\CODE\CPP\CALCULATOR\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKELISTS.TXT
 setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild -BD:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild --check-stamp-file D:/code/cpp/assignment_cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/cpp/calculator/build/_deps/ftxui-subbuild -BD:/code/cpp/calculator/build/_deps/ftxui-subbuild --check-stamp-file D:/code/cpp/calculator/build/_deps/ftxui-subbuild/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone

@@ -1,142 +1,52 @@
 # FTXUI Calculator
 
-一个基于 C++ 和 FTXUI 库实现的终端计算器程序。
+一个基于 C++17 和 FTXUI 的终端计算器，支持键盘与鼠标操作。
 
-## 功能特性
+## 功能
 
-- 支持基本算术运算：加、减、乘、除
-- 支持小数点输入
-- 清除功能（C）
-- 退格功能（Backspace）
-- 支持负数运算
-- 美观的终端界面
+- 基本运算：`+` `-` `*` `/`
+- 小数输入与退格删除
+- 清空（`C`）
+- 正负号切换（`+/-`）
+- 百分比（`%`）
+- 等号计算（`=`）
+- 鼠标点击按钮
+- 键盘输入数字与运算符
 
-## 技术栈
+## 构建环境
 
-- C++ 17
-- FTXUI（终端 UI 库）
-- CMake（构建工具）
+- CMake `3.20+`
+- 支持 C++17 的编译器
 
-## 构建方法
-
-### 依赖要求
-
-- CMake 3.20+
-- C++ 编译器（支持 C++17）
-
-### 构建步骤
+## 编译方式（Windows / Linux / macOS）
 
 ```bash
-# 创建 build 目录
-mkdir -p build && cd build
-
-# 配置 CMake
-cmake .. -DCMAKE_BUILD_TYPE=Release
-
-# 编译
-cmake --build . --config Release
-
-# 运行
-./calculator  # Linux/macOS
-.\Release\calculator.exe  # Windows
+cmake -S . -B build
+cmake --build build --config Release
 ```
 
-## 使用说明
+## 可执行文件位置
 
-### 界面布局
+本项目已在 `CMakeLists.txt` 中固定输出目录：
 
-```
-┌─────────────────────────────┐
-│      123.456               │  ← 显示屏幕
-├─────────────────────────────┤
-│  C   ±   %   /  │          │
-│  7   8   9   *  │          │
-│  4   5   6   -  │  计算器  │
-│  1   2   3   +  │          │
-│  0   .   =      │          │
-└─────────────────────────────┘
-```
+- Release: `build/bin/RELEASE/calculator.exe`（Windows）
+- 其他配置：`build/bin/<CONFIG>/`
 
-### 按键说明
+## 运行
 
-| 按键 | 功能 |
-|------|------|
-| 0-9 | 输入数字 |
-| . | 小数点 |
-| + | 加法 |
-| - | 减法 |
-| * | 乘法 |
-| / | 除法 |
-| = | 计算结果 |
-| C | 清除 |
-| Backspace | 退格 |
-| Enter | 计算结果 |
+Windows:
 
-### 快捷键
-
-- `Ctrl+C` 或 `q`：退出程序
-- `Enter`：计算结果
-- `Backspace`：删除最后一个字符
-
-## 项目结构
-
-```
-calculator/
-├── CMakeLists.txt   # CMake 配置文件
-├── README.md        # 项目说明文档
-└── src/
-    ├── calculator.hpp   # 计算器类头文件
-    ├── calculator.cpp   # 计算器类实现
-    └── main.cpp         # 主程序入口
+```bash
+.\build\bin\RELEASE\calculator.exe
 ```
 
-## 计算器类设计
+## 操作说明
 
-### 核心类：Calculator
-
-| 方法 | 说明 |
-|------|------|
-| `input(char c)` | 输入字符（数字、运算符等） |
-| `clear()` | 清除所有输入 |
-| `backspace()` | 删除最后一个字符 |
-| `calculate()` | 执行计算 |
-| `getDisplay()` | 获取显示内容 |
-| `getResult()` | 获取计算结果 |
-
-## 开发说明
-
-### 添加新功能
-
-1. 在 `calculator.hpp` 中添加方法声明
-2. 在 `calculator.cpp` 中实现方法
-3. 在 `main.cpp` 中添加 UI 和事件处理
-
-### 自定义样式
-
-修改 `main.cpp` 中的样式配置：
-
-```cpp
-// 修改按钮颜色
-Button("1", ...) | bgcolor(Color::Blue);
-
-// 修改显示字体
-text(display) | bold | color(Color::Cyan);
-```
-
-## 贡献指南
-
-欢迎提交 Issue 和 Pull Request！
-
-### 提交规范
-
-- 代码风格：遵循 Google C++ 风格
-- 提交信息：清晰描述修改内容
-- 测试：确保修改不会破坏现有功能
-
-## 许可证
-
-MIT License
-
-## 联系方式
-
-如有问题或建议，请提交 Issue。
+- 鼠标：点击按钮即可输入与计算
+- 键盘数字：`0-9`
+- 键盘运算符：`+ - * /`
+- 小数点：`.`
+- 计算：`Enter` 或 `=`
+- 退格：`Backspace`
+- 清空：`C`
+- 退出：`Q` 或 `Esc`

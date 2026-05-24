@@ -1,7 +1,12 @@
 #include "calculator.hpp"
-#include <ftxui/dom/elements.hpp>
+
 #include <ftxui/component/component.hpp>
+#include <ftxui/component/component_options.hpp>
 #include <ftxui/component/screen_interactive.hpp>
+#include <ftxui/dom/elements.hpp>
+
+#include <string>
+#include <vector>
 
 using namespace ftxui;
 
@@ -19,6 +24,37 @@ Color getButtonColor(const std::string& label) {
     return Color::White;
 }
 
+void PressButton(Calculator& calc, const std::string& label) {
+    if (label == "C") {
+        calc.clear();
+    } else if (label == "+/-") {
+        calc.toggleSign();
+    } else if (label == "%") {
+        calc.percent();
+    } else if (label == "=") {
+        calc.calculate();
+    } else if (label.size() == 1) {
+        calc.input(label[0]);
+    }
+}
+
+ButtonOption MakeButtonOption(const std::string& label) {
+    auto option = ButtonOption::Animated(Color::GrayDark, getButtonColor(label),
+                                         getButtonColor(label), Color::Black);
+    option.transform = [](const EntryState& state) {
+        auto content = text(state.label) | center | bold |
+                       size(WIDTH, EQUAL, 7) | size(HEIGHT, EQUAL, 3);
+        auto button = content | borderRounded;
+
+        if (state.focused) {
+            button = button | inverted;
+        }
+
+        return button;
+    };
+    return option;
+}
+
 int main() {
     ClearScreen();
     
@@ -33,60 +69,48 @@ int main() {
         "0", ".", "=",
     };
     
-    int selected_button = -1;
-    
-    auto component = Renderer([&] {
-        Elements button_rows;
-        
-        for (int i = 0; i < 5; ++i) {
-            Elements buttons_in_row;
-            int start = i * 4;
-            int end = (i == 4) ? start + 3 : start + 4;
-            
-            for (int j = start; j < end; ++j) {
-                const std::string& label = buttons[j];
-                bool is_selected = (selected_button == j);
-                
-                std::string button_text = " " + label + " ";
-                while (button_text.size() < 6) button_text += " ";
-                
-                Element button = text(button_text) | color(getButtonColor(label));
-                if (is_selected) {
-                    button = button | inverted | bold;
-                }
-                
-                buttons_in_row.push_back(button);
-            }
-            
-            button_rows.push_back(hbox(buttons_in_row));
+    std::vector<Component> rows;
+    for (int i = 0; i < 5; ++i) {
+        std::vector<Component> row_buttons;
+        int start = i * 4;
+        int end = (i == 4) ? start + 3 : start + 4;
+
+        for (int j = start; j < end; ++j) {
+            const std::string label = buttons[j];
+            row_buttons.push_back(Button(label, [&, label] {
+                PressButton(calc, label);
+            }, MakeButtonOption(label)));
         }
-        
-        auto button_grid = vbox(button_rows);
-        
+
+        rows.push_back(Container::Horizontal(row_buttons));
+    }
+
+    auto button_grid = Container::Vertical(rows);
+
+    auto component = Renderer(button_grid, [&] {
         auto display = text(calc.getDisplay()) 
             | align_right 
-            | size(WIDTH, EQUAL, 36)
+            | size(WIDTH, EQUAL, 38)
             | color(calc.hasError() ? Color::Red : Color::Cyan)
             | bold;
         auto result = text(calc.getResult()) 
             | dim 
             | align_right 
-            | size(WIDTH, EQUAL, 36)
+            | size(WIDTH, EQUAL, 38)
             | color(Color::GrayLight);
         
         auto display_area = vbox({result, display}) | size(HEIGHT, EQUAL, 2);
         
         auto calculator = vbox({
-            text("========================") | color(Color::Yellow),
-            text("|     CALCULATOR       |") | color(Color::Yellow) | bold,
-            text("========================") | color(Color::Yellow),
+            text("CALCULATOR") | color(Color::Yellow) | bold | center,
+            separator(),
             display_area,
-            text("========================") | color(Color::Yellow),
-            button_grid,
-            text("========================") | color(Color::Yellow),
-            text("Keys: 0-9, +-*/, C, Enter") | color(Color::GrayLight),
-            text("Press Q to quit") | color(Color::GrayLight),
-        });
+            separator(),
+            button_grid->Render(),
+            separator(),
+            text("Mouse click, Tab/Arrows + Enter, or keyboard input") | color(Color::GrayLight),
+            text("Backspace deletes, C clears, Q/Esc quits") | color(Color::GrayLight),
+        }) | borderRounded | size(WIDTH, EQUAL, 44);
         
         return calculator | center;
     });
@@ -126,50 +150,6 @@ int main() {
         
         if (event == Event::Character('c') || event == Event::Character('C')) {
             calc.clear();
-            return true;
-        }
-        
-        if (event == Event::ArrowLeft) {
-            if (selected_button >= 0) {
-                int col = selected_button % 4;
-                if (col > 0) selected_button--;
-            }
-            return true;
-        }
-        
-        if (event == Event::ArrowRight) {
-            if (selected_button >= 0) {
-                int row = selected_button / 4;
-                int col = selected_button % 4;
-                int max_col = (row == 4) ? 2 : 3;
-                if (col < max_col) selected_button++;
-            }
-            return true;
-        }
-        
-        if (event == Event::ArrowUp) {
-            if (selected_button > 3) {
-                selected_button -= 4;
-            }
-            return true;
-        }
-        
-        if (event == Event::ArrowDown) {
-            if (selected_button < 15) {
-                int new_button = selected_button + 4;
-                if (new_button < (int)buttons.size()) {
-                    selected_button = new_button;
-                }
-            }
-            return true;
-        }
-        
-        if (event == Event::Tab) {
-            if (selected_button < 0) {
-                selected_button = 0;
-            } else {
-                selected_button = (selected_button + 1) % buttons.size();
-            }
             return true;
         }
         
